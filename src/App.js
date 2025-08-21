@@ -1,23 +1,35 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import UserCard from "./components/UserCard";
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <h1>User Cards</h1>
+      <div className="cards-container">
+        <UserCard
+          name="Ahmed Hazem"
+          role="Software Engineer"
+          image="https://avatars.githubusercontent.com/u/9919?s=280&v=4"
+        />
+
+        <UserCard
+          name="Mariam Ali"
+          role="UI/UX Designer"
+          image="https://cdn-icons-png.flaticon.com/512/2922/2922561.png"
+        />
+
+        <UserCard
+          name="Abanob"
+          role="Data Scientist"
+          image="https://cdn-icons-png.flaticon.com/512/2922/2922510.png"
+        />
+
+        <UserCard
+          name="Mayar Eid"
+          role="Software Engineer"
+          image="https://cdn-icons-png.flaticon.com/512/2922/2922656.png"
+        />
+      </div>
     </div>
   );
 }
